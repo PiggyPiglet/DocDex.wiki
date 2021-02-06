@@ -81,4 +81,3 @@ The searching algorithm for methods still uses a lot of the above logic, it just
 If your query has parameters, and they aren't full parameters, but rather type or name parameters, that's where we get to the worst case search. We have to do 5 searches here. The first 4 are method & parameter searches on the type and name collections. The last search is comparing the results from the 4 previous searches to your query, and determining the best match.
 
 Likewise to types & fields, if there's a direct match for a method, the result will be returned in O(1) time.
-
