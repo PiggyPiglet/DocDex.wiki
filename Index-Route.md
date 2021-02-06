@@ -12,15 +12,19 @@ The javadoc and query are the only required parameters, whereas limit and algori
 The javadoc refers to one of the names you set for a particular javadoc object in the app's config.json. For example, by default, the jdk has two aliases set, `jdk`, and `jdk11`, so for the jdk parameter, you could use either of these values.
 
 The query, while having lots going on behind the scenes, isn't too hard to use. First off there's 3 types of objects you can search for, however there's different ways you can search for these. Here's a little table:
+
 | type | method | field |
 |------|--------|-------|
 | name | name   | name  |
 | fqn  | fqn    | fqn   |
+
 And for methods:
+
 | full params | type params | name params |
 |-------------|-------------|-------------|
 | name        | name        | name        |
 | fqn         | fqn         | fqn         |
+
 Yeah so that's actually 12 ways to search, not 3, but I said 3 because it's kinda 3 if you think about it in the way I do, which I'm not going to delve into further because we're going off on a tangent at this point, let's get back on track.
 
 A name is a name, not an fqn. An fqn is a name and a package. e.g.
