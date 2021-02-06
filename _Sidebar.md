@@ -1,4 +1,4 @@
-- [Home](https://github.com/PiggyPiglet/DocDex/wiki/home)
+- [API](https://github.com/PiggyPiglet/DocDex/wiki/home)
   - Routes
     - [Index Route](https://github.com/PiggyPiglet/DocDex/wiki/Index-Route)
     - [Javadocs Route](https://github.com/PiggyPiglet/DocDex/wiki/Javadocs-Route)
