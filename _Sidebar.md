@@ -11,3 +11,5 @@
   - [Invite](https://piggypiglet.me/docdex)
   - [Public Instance](https://github.com/PiggyPiglet/DocDex/wiki/Public-Instance)
   - [Commands](https://github.com/PiggyPiglet/DocDex/wiki/Discord-Commands)
+
+<!-- TODO: add requirements & installation to api, add running page for discord -->
