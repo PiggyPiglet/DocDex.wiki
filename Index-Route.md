@@ -37,6 +37,15 @@ Hopefully those examples make it a bit more clear how it all works. By the way, 
 
 Now you're probably wondering what's with these little squiggly lines (tildes), those are method separators. In the actual app, methods are separated with `#`, but due to that symbol having special meaning in urls, we simply replace it with `~` when querying the api. Additionally, due to `%` also having special meaning, for fields instead of using `%`, we use `-`.
 
+### Examples
+```
+/index?javadoc=1.16.4&query=commandexecutor
+/index?javadoc=1.16.4&query=commandexecutor~oncommand
+/index?javadoc=jdk&query=map~getordefault(key, defaultvalue)
+/index?javadoc=1.16.4&query=material-birch_log
+/index?javadoc=1.16.4&query=material-birch&limit=7
+```
+
 ### Interpretation
 
 Now, what do these results mean? Well, if you want to use these results, you'll need to go look at the object structure, as that explains exactly what everything means. Actually, not quite everything, there's one thing here that the object structure doesn't explain, and that's the `name` field of the root objects in the result set. This name field is used for inheritance purpose. For example, if you query `player~getname` from the spigot javadoc on the [official DocDex instance](https://docdex.helpch.at/index?javadoc=spigot&query=player~getname), the name of the documented object that is returned is CommandSender#getName(), because that's where Player inherits the getName method from. However, the name field of the root object is `player#getname()`. The name field is not equal to whatever you put in your query, it's equal to what's stored in memory in DocDex.
@@ -44,13 +53,13 @@ Now, what do these results mean? Well, if you want to use these results, you'll 
 ### Errors
 Assuming your query and javadoc are valid, even if there's no direct match, a result will always be returned due to the fuzzy search that kicks in if a perfect match isn't found. We don't use edit distances, so it'll just find whatever is closest.
 
-**DocDex is still initializing**:
+**DocDex is still initializing**:<br/>
 You'll get this message, along with a 503 status code if you attempt to query something while the API is still starting up.
 
-**Unkown javadoc: %blah%**
+**Unkown javadoc: %blah%**:<br/>
 You'll get this message along with a 400 status code if you query from a non-existent javadoc. 
 
-**Javadoc and/or query not provided**
+**Javadoc and/or query not provided**:<br/>
 You'll get this message along with a 400 status code if you do not provide the javadoc and/or query in the request.
 
 ### Internals
