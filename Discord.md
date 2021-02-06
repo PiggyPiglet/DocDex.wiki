@@ -5,15 +5,15 @@ The discord bot is a fully functional, example implementation of the DocDex API.
 ## Pictures
 <details>
   <summary>Types</summary>
-  ![Example 1](https://cdn.piggypiglet.me/docdex/examples/example1.png)
+  <img src="https://cdn.piggypiglet.me/docdex/examples/example1.png">
 </details>
 <details>
   <summary>Methods</summary>
-  ![Example 2](https://cdn.piggypiglet.me/docdex/examples/example2.png)
+  <img src="https://cdn.piggypiglet.me/docdex/examples/example2.png">
 </details>
 <details>
   <summary>Fields</summary>
-  ![Example 3](https://cdn.piggypiglet.me/docdex/examples/example3.png)
+  <img src="https://cdn.piggypiglet.me/docdex/examples/example3.png">
 </details>
 
 ## Mechanics
