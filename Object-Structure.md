@@ -4,6 +4,7 @@ There's 4 main classes which are a part of the object structure.
 - TypeMetadata
 - MethodMetadata
 - FieldMetadata
+
 The idea is, that any similarities between the 3 types of metadata, should be in the documented object class, whereas specific things are in the metadata classes. Currently, the DocumentedObject class has the following fields:
 - `link`: Link to the object on the javadoc.
 - `type`: What kind of object this is (class, method, etc).
@@ -16,6 +17,7 @@ The idea is, that any similarities between the 3 types of metadata, should be in
 - `deprecationMessage`: Comment left by the author on the reasoning of this object's deprecation.
 - `modifiers`: Ordered set of the object's modifiers.
 - `metadata`: Either TypeMetadata, MethodMetadata, or FieldMetadata.
+
 None of these fields will ever be null, strings and collections will default to empty, and booleans false. The metadata field itself is of type Object, but it is guaranteed to be one of the 3 specified before. Which metadata it is can be determined via the type field. Mutability/immutability on the collections (in documented object and metadata objects) isn't guaranteed, but ideally they shouldn't ever be modified.
 
 ## Type Metadata
@@ -29,6 +31,7 @@ The type metadata has the following fields, which from their naming should all b
 - `implementingClasses`
 - `methods`
 - `fields`
+
 These are all unordered sets of strings (fqns).
 
 ## Detail Metadata
