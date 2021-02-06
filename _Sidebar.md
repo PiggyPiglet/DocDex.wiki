@@ -1,0 +1,7 @@
+- [Home](https://github.com/PiggyPiglet/DocDex/wiki/home)
+  - Routes
+    - [Index Route](https://github.com/PiggyPiglet/DocDex/wiki/Index-Route)
+    - [Javadocs Route](https://github.com/PiggyPiglet/DocDex/wiki/Javadocs-Route)
+  - [Object Structure](https://github.com/PiggyPiglet/DocDex/wiki/Object-Structure)
+  - Population
+    - [Web Crawling](https://github.com/PiggyPiglet/DocDex/wiki/Web-Crawling)
