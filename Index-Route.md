@@ -27,7 +27,7 @@ And for methods:
 
 Yeah so that's actually 12 ways to search, not 3, but I said 3 because it's kinda 3 if you think about it in the way I do, which I'm not going to delve into further because we're going off on a tangent at this point, let's get back on track.
 
-A name is a name, not an fqn. An fqn is a name and a package. e.g.
+A name is a name, not an fqn. An fqn is a name and a package. e.g.<br/>
 `String` = name, `java.lang.String` = fqn.<br/>
 `String~chars` = name, `java.lang.String~chars` = fqn.<br/>
 `String~getBytes(String charsetName)` = name full params, `java.lang.String~getBytes(String charsetName)` = fqn full params.<br/>
