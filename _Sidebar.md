@@ -8,6 +8,7 @@
   - [Running](https://github.com/PiggyPiglet/DocDex/wiki/Running-The-App)
   - [Commands](https://github.com/PiggyPiglet/DocDex/wiki/App-Commands)
 - [Discord](https://github.com/PiggyPiglet/DocDex/wiki/Discord)
+  - [Invite](https://piggypiglet.me/docdex)
   - [Public Instance](https://github.com/PiggyPiglet/DocDex/wiki/Public-Instance)
   - [Commands](https://github.com/PiggyPiglet/DocDex/wiki/Discord-Commands)
   - [Running](https://github.com/PiggyPiglet/DocDex/wiki/Running-The-Discord-Bot)
