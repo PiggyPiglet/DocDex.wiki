@@ -1,3 +1,27 @@
+# Requirements
+- Java 11
+- MongoDB
+
+## Installation
+### Windows
+Download and install version 11 (or above) of the JDK, I recommend doing so via [AdoptOpenJDK](https://adoptopenjdk.net/).
+Download and install MongoDB server via https://www.mongodb.com/try/download/community.
+I also recommend installing [Compass](https://www.mongodb.com/try/download/compass), which is a MongoDB client.
+
+### Unix (macOS/Linux)
+Open your preferred terminal and run these commands individually:
+```bash
+curl -s "https://get.sdkman.io" | bash
+source "$HOME/.sdkman/bin/sdkman-init.sh" # run this if you don't want to open a new terminal
+sdk install java 11.0.10.hs-adpt
+```
+
+Follow the relevant guide [here](https://docs.mongodb.com/manual/administration/install-community/) for installing MongoDB.
+
+### Verification
+Verify your install works by opening a new terminal, and running `java -version`. It should say the java version is 11 somewhere in the message.
+If you installed compass, you can verify your installation by opening the app, and simply clicking connnect. You don't need to enter any text in the input box.
+
 # Usage
 To run the app, simply execute the following command:
 ```bash
