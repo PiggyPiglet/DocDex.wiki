@@ -13,6 +13,7 @@ source "$HOME/.sdkman/bin/sdkman-init.sh" # run this if you don't want to open a
 sdk install java VERSION
 ```
 > Replace `VERSION` with the latest java 11 adoptopenjdk version (use the identifier) listed on `sdk list java`. Currently, the version is `11.0.11.hs-adpt`
+> e.g. `sdk install java 11.0.11.hs-adpt`
 
 ### Verification
 Verify your install works by opening a new terminal, and running `java -version`. It should say the java version is 11 somewhere in the message.
