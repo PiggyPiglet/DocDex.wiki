@@ -12,7 +12,7 @@ curl -s "https://get.sdkman.io" | bash
 source "$HOME/.sdkman/bin/sdkman-init.sh" # run this if you don't want to open a new terminal
 sdk install java VERSION
 ```
-> Replace `VERSION` with the latest java 11 adoptopenjdk version (use the identifier) listed on `sdk list java`. Currently, the version is `11.0.11.hs-adpt`
+> Replace `VERSION` with the latest java 11 adoptopenjdk version (use the identifier) listed on `sdk list java`. Currently, the version is `11.0.11.hs-adpt`<br/>
 > e.g. `sdk install java 11.0.11.hs-adpt`
 
 ### Verification
